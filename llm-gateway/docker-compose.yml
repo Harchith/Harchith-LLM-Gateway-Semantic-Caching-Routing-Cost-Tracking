@@ -1,0 +1,11 @@
+services:
+  redis:
+    image: redis:7-alpine
+  gateway:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      GATEWAY_BACKEND: sim          # sim | hf | openai (see README)
+      REDIS_URL: redis://redis:6379/0
+      CACHE_THRESHOLD: "0.85"
+    depends_on: [redis]

@@ -1,0 +1,14 @@
+scikit-learn
+numpy
+matplotlib
+fastapi
+uvicorn
+pydantic
+httpx
+redis
+sentence-transformers
+transformers
+accelerate
+torch
+pytest
+fakeredis
